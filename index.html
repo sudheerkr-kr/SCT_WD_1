@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Polished Landing — Animated</title>
+  <meta name="description" content="Polished responsive landing page with rich animations (no frameworks)." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header id="siteHeader" class="header">
+    <div class="wrap">
+      <a class="brand" href="#home">My<span class="accent">Site</span></a>
+
+      <nav class="nav" id="mainNav" aria-label="Primary">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn-primary" href="#contact">Get Started</a>
+        <button id="burger" class="burger" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile slide menu -->
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+      <div class="mobile-inner">
+        <nav class="mobile-nav">
+          <a href="#home" class="mobile-link">Home</a>
+          <a href="#features" class="mobile-link">Features</a>
+          <a href="#pricing" class="mobile-link">Pricing</a>
+          <a href="#about" class="mobile-link">About</a>
+          <a href="#contact" class="mobile-link">Contact</a>
+        </nav>
+        <a class="btn-primary block" href="#contact">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <!-- animated blob SVG -->
+        <svg class="blob" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g transform="translate(300,300)">
+            <path id="blobPath" d="M120,-160C156,-125,179,-79,186,-30C193,19,184,69,154,106C124,143,73,166,23,179C-27,193,-54,197,-95,185C-136,173,-190,145,-208,96C-227,47,-210,-17,-182,-72C-154,-128,-116,-174,-69,-206C-22,-238,31,-256,84,-240C137,-224,84,-195,120,-160Z" fill="url(#g1)"/>
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#06b6d4"/>
+                <stop offset="1" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+          </g>
+        </svg>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-left">
+          <h1 class="hero-title">
+            <span class="gradient-text">Design</span> beautiful<br>web experiences
+          </h1>
+          <p class="hero-sub"><span id="typewriter"></span></p>
+
+          <div class="hero-ctas">
+            <a class="btn-primary" href="#pricing">Start Free</a>
+            <a class="btn-ghost" href="#features">Learn More</a>
+          </div>
+
+          <div class="kpis">
+            <div class="kpi">
+              <div class="kpi-num">1.8k+</div>
+              <div class="kpi-label">Users</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-num">99.97%</div>
+              <div class="kpi-label">Uptime</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-num">24/7</div>
+              <div class="kpi-label">Support</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="mockup" id="mockup">
+            <!-- simple card stack illustration (can replace with image) -->
+            <div class="card card-top">Dashboard preview</div>
+            <div class="card card-mid">Analytics</div>
+            <div class="card card-bot">Widgets</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <div class="wrap">
+        <h2 class="section-title">What you get</h2>
+        <p class="muted">Small, fast, and delightful building blocks ready to use.</p>
+
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <div class="feature-icon">🔥</div>
+            <h3>Fast UI</h3>
+            <p>Tiny CSS + optimized JS for snappy performance.</p>
+          </article>
+
+          <article class="feature reveal delay-1">
+            <div class="feature-icon">⚙️</div>
+            <h3>Customizable</h3>
+            <p>Easily change colors, spacing, and typography.</p>
+          </article>
+
+          <article class="feature reveal delay-2">
+            <div class="feature-icon">🔒</div>
+            <h3>Accessible</h3>
+            <p>Focus states, keyboard navigation, and ARIA where needed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section section-alt">
+      <div class="wrap">
+        <h2 class="section-title">Pricing</h2>
+        <div class="pricing-grid">
+          <div class="plan reveal">
+            <div class="plan-name">Starter</div>
+            <div class="plan-price">Free</div>
+            <ul class="plan-list"><li>Basic features</li><li>Community support</li></ul>
+            <a class="btn-ghost" href="#contact">Get</a>
+          </div>
+          <div class="plan reveal delay-1 popular">
+            <div class="plan-badge">Popular</div>
+            <div class="plan-name">Pro</div>
+            <div class="plan-price">$9 / mo</div>
+            <ul class="plan-list"><li>Everything starter +</li><li>Analytics</li></ul>
+            <a class="btn-primary" href="#contact">Start</a>
+          </div>
+          <div class="plan reveal delay-2">
+            <div class="plan-name">Enterprise</div>
+            <div class="plan-price">Contact</div>
+            <ul class="plan-list"><li>Custom SLAs</li><li>Dedicated support</li></ul>
+            <a class="btn-ghost" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2 class="section-title">About</h2>
+        <p class="muted">We care about performance and design. This demo uses only HTML/CSS/JS so you can easily adapt it.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-cta">
+      <div class="wrap cta-wrap">
+        <div>
+          <h2 class="section-title">Ready to build?</h2>
+          <p class="muted">Send a message and we’ll help you get started.</p>
+        </div>
+        <a class="btn-primary" href="mailto:hello@example.com">Contact Us</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div class="muted">© <span id="year"></span> MySite</div>
+        <div class="muted">Made with ♥ — Fast & Accessible</div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
